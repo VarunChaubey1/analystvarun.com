@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Varun Chaubey | Power BI Developer &amp; Data Analyst — AnalystVarun</title>
-<meta name="description" content="AnalystVarun is a Power BI & data analytics studio. 14+ dashboards shipped, 65% faster load times, 700K+ records automated. Free dashboard audit. Projects from ₹2K.">
+<title>Varun Chaubey | Power BI Developer &amp; BI Engineer</title>
+<meta name="description" content="Explore Varun Chaubey’s Power BI portfolio, SQL, DAX, Python, data modelling and reporting automation. BI consulting through AnalystVarun Studio.">
 <meta name="keywords" content="Power BI developer, freelance Power BI, DAX expert, data visualization India, hire BI developer, Power BI consultant, ETL pipelines, dashboard optimization">
 <meta name="author" content="Varun Kumar Chaubey">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -633,12 +633,13 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
   <div class="wrap hero-grid">
     <div>
       <div class="avail rv"><span class="pulse"></span>AVAILABLE FOR PROJECT INQUIRIES</div>
-      <p class="hero-identity">VARUN KUMAR CHAUBEY / POWER BI DEVELOPER</p><h1 class="rv">Turning complex data into <em>clear business decisions.</em></h1>
+      <p class="hero-identity">VARUN KUMAR CHAUBEY / POWER BI DEVELOPER | BI ENGINEER</p><h1 class="rv">Turning complex data into <em>clear business decisions.</em></h1>
       <p class="hero-sub rv" style="transition-delay:.16s">I build Power BI dashboards, reliable data models and automated reporting systems. Through <b>AnalystVarun Studio</b>, I help teams turn raw data into actionable insights.</p>
       <p class="ticker rv" id="ticker" style="transition-delay:.22s">building dashboards teams open every morning_</p>
       <div class="hero-cta rv" style="transition-delay:.28s">
         <a href="#work" class="btn btn-a">Explore my projects →</a>
         <a href="#hire" class="btn btn-o">Discuss a project</a>
+        <a href="#about" class="btn btn-o" data-event="recruiter_quick_view">Recruiter profile</a>
       </div>
       <p class="hero-note rv" style="transition-delay:.34s">POWER BI · SQL · DAX · PYTHON / <b>BUSINESS INTELLIGENCE</b></p>
     </div>
@@ -728,6 +729,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
     </div>
     <div class="project-tools" aria-label="Filter interactive projects"><button type="button" data-project-filter="all" aria-pressed="true">All reports</button><button type="button" data-project-filter="Finance" aria-pressed="false">Finance</button><button type="button" data-project-filter="Politics" aria-pressed="false">Election</button><button type="button" data-project-filter="Food" aria-pressed="false">Restaurant</button><span class="project-count" id="projectCount" aria-live="polite">3 interactive reports</span></div>
     <div class="grid g3" id="projGrid"></div>
+    <div id="caseStudies" class="preview-note"><h3 class="preview-heading">Project case studies</h3></div>
     <noscript><p>Interactive report cards require JavaScript. Dashboard screenshots remain available below.</p></noscript>
     <h3 class="preview-heading">More dashboard previews</h3><p class="preview-note">Open a screenshot to inspect the report design. These previews are not interactive reports.</p>
     <div class="preview-grid"><a class="preview-card" href="images/projects/Spotify-thumbnail.webp" target="_blank" rel="noopener"><img src="images/projects/Spotify-thumbnail.webp" alt="Spotify analytics dashboard preview" width="640" height="360" loading="lazy" decoding="async"><span>Spotify analytics · View screenshot ↗</span></a>
@@ -925,13 +927,13 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
       <div class="mini"><b>1–2 wks</b><span>Turnaround</span></div>
       <div class="mini"><b>IN · US · EU</b><span>Timezones</span></div>
     </div>
-    <form id="cForm" class="rv" novalidate>
+    <form id="cForm" class="rv">
       <div class="f2">
-        <div><label for="f-name">Your Name *</label><input id="f-name" name="name" type="text" required placeholder="John Smith" autocomplete="name"></div>
-        <div><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required placeholder="john@company.com" autocomplete="email"></div>
+        <div><label for="f-name">Your Name *</label><input id="f-name" maxlength="120" name="name" type="text" required placeholder="John Smith" autocomplete="name"></div>
+        <div><label for="f-email">Email *</label><input id="f-email" maxlength="254" name="email" type="email" required placeholder="john@company.com" autocomplete="email"></div>
       </div>
       <div class="f2">
-        <div><label for="f-phone">Phone / WhatsApp</label><input id="f-phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel"></div>
+        <div><label for="f-phone">Phone / WhatsApp</label><input id="f-phone" maxlength="40" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel"></div>
         <div><label for="f-budget">Budget Range</label>
           <select id="f-budget" name="budget">
             <option value="" disabled selected>Select range</option>
@@ -949,8 +951,8 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
           <option>Buy a Template</option><option>Free Dashboard Audit</option><option>Something Else</option>
         </select>
       </div>
-      <div><label for="f-msg">Project Details *</label><textarea id="f-msg" name="message" required placeholder="Tell me about your data, current setup, and what you want to achieve..."></textarea></div>
-      <p class="privacy">By submitting, you agree to be contacted about your project. Your details are never shared.</p>
+      <div><label for="f-msg">Project Details *</label><textarea id="f-msg" maxlength="3000" name="message" required placeholder="Tell me about your data, current setup, and what you want to achieve..."></textarea></div>
+      <p class="privacy">By submitting, you agree to be contacted about your project. Read our <a href="privacy.html">privacy policy</a>. If email delivery is not configured, your email app will open and you must send the message yourself.</p>
       <button type="submit" id="sendBtn" class="btn btn-a" style="width:100%;padding:15px"><span id="btnTxt">Send Project Details →</span></button>
     </form>
     <div class="contacts rv">
@@ -1241,6 +1243,15 @@ if (pj) PROJECTS.forEach(function(p, i) {
     '<span class="proj-link">VIEW LIVE DASHBOARD ' + icon('ext', 13) + '</span></div></a>');
 });
 
+var cases = el("caseStudies");
+if (cases) PROJECTS.forEach(function(p) {
+  var details = document.createElement("details");
+  var summary = document.createElement("summary"); summary.textContent = p.t; details.appendChild(summary);
+  var desc = document.createElement("p"); desc.textContent = p.d; details.appendChild(desc);
+  var note = document.createElement("p"); note.textContent = "Data sources, model architecture and measured outcomes are not documented here yet."; details.appendChild(note);
+  var link = document.createElement("a"); link.href = p.link; link.target = "_blank"; link.rel = "noopener noreferrer"; link.textContent = "Open in Power BI"; details.appendChild(link); cases.appendChild(details);
+  details.addEventListener("toggle", function(){ if(details.open && typeof window.gtag === "function") window.gtag("event","project_case_study_view",{project:p.t}); });
+});
 if (pj) {
   var filters = document.querySelectorAll('[data-project-filter]');
   filters.forEach(function(btn) {
@@ -1564,7 +1575,7 @@ var form = el('cForm');
 if (form) form.addEventListener('submit', function(e) {
   e.preventDefault();
   var fd = new FormData(form), d = {};
-  fd.forEach(function(v, k) { d[k] = v; });
+  fd.forEach(function(v, k) { d[k] = typeof v === "string" ? v.trim() : v; });
   if (!d.name || !d.email || !d.service || !d.message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) return toast(false);
 
   var btn = el('sendBtn'), txt = el('btnTxt');
@@ -1581,7 +1592,7 @@ if (form) form.addEventListener('submit', function(e) {
       from_name: d.name, from_email: d.email, phone: d.phone || 'Not provided',
       budget: d.budget || 'Not specified', service: d.service, message: d.message, slot: 'Flexible'
     }).then(function() { reset(); toast(true); form.reset(); })
-      .catch(function() { reset(); mailto(); toast(false); });
+      .catch(function() { reset(); mailto(); toast("tMail"); });
   } else { reset(); mailto(); toast('tMail'); }
 });
 
@@ -1717,6 +1728,13 @@ if (form) form.addEventListener('submit', function(e) {
     });
 
   setTimeout(function() { var w = el('vw'); if (w) w.classList.add('show'); }, 1600);
+})();
+</script>
+<script>
+(function(){
+  function track(name,params){if(typeof window.gtag==="function") window.gtag("event",name,params||{});}
+  document.addEventListener("click",function(e){var a=e.target.closest("a");if(!a)return;var href=a.getAttribute("href")||"";if(a.dataset.event)track(a.dataset.event);else if(href.indexOf("https://app.powerbi.com/")===0)track("powerbi_demo_open");else if(href.indexOf("https://www.linkedin.com/")===0)track("linkedin_click");else if(href.indexOf("https://wa.me/")===0)track("whatsapp_click");});
+  var f=document.getElementById("cForm");if(f)f.addEventListener("focusin",function start(){track("service_enquiry_start");f.removeEventListener("focusin",start);});
 })();
 </script>
 </body>
