@@ -591,6 +591,88 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 @media(max-width:600px){.wrap,.nav-in{padding-left:18px;padding-right:18px}.hero h1{font-size:clamp(34px,9vw,50px)}.hero-sub{font-size:16px}.sec{padding:56px 0}.skills-grid,.preview-grid{grid-template-columns:1fr}.dash-body{gap:8px;padding:10px}.tile{padding:12px}.tile-num{font-size:22px}.donut-wrap{flex-wrap:wrap;gap:5px}.hero-cta .btn{flex:1 1 140px}.project-count{width:100%;margin-left:0}.wa{right:12px;bottom:12px}.wa-pop{max-width:calc(100vw - 24px)}.vw{display:none}}
 @media(prefers-reduced-motion:reduce){.pulse::before{animation:none}.marq-track{animation:none;flex-wrap:wrap;width:auto}}
 
+
+/* ================ ANALYSTVARUN REDESIGN V2 ================
+   Visual system only; previous services, projects, pricing, lead integrations,
+   analytics, lightbox, WhatsApp and review features are retained.
+*/
+:root{--bg:#090f1e;--panel:#101b30;--panel2:#15223b;--tile:#14223b;--line:rgba(143,175,225,.15);--line2:rgba(143,175,225,.28);--text:#edf5ff;--muted:#aab9ce;--dim:#7890b1;--amber:#60a5fa;--amber2:#2563eb;--cyan:#38bdf8;--green:#6ee7b7;--disp:'Space Grotesk',sans-serif;--body:'Instrument Sans',sans-serif;--r:16px;--r2:24px}
+body{background:var(--bg);background-image:radial-gradient(ellipse 50% 23% at 95% 4%,rgba(48,95,181,.14),transparent),radial-gradient(ellipse 30% 25% at 0% 35%,rgba(10,120,160,.045),transparent)}
+nav{background:rgba(9,15,30,.88);border-bottom:1px solid var(--line);box-shadow:0 3px 25px rgba(0,0,0,.1)}
+.nav-in,.wrap{max-width:1200px}
+.nav-in{height:72px}
+.logo{font-size:17px}.logo-badge{width:38px;height:38px;color:white;background:linear-gradient(145deg,#60a5fa,#2563eb);box-shadow:0 6px 20px rgba(37,99,235,.22)}
+.nav-links{gap:19px}.nav-links a{font-family:var(--body);font-size:12px;letter-spacing:0;text-transform:none;font-weight:600}.nav-links .btn{color:white!important}
+.btn{border-radius:10px;font-weight:700;transition:transform .2s,box-shadow .2s,border-color .2s}
+.btn-a{color:white;background:linear-gradient(135deg,#3679ee,#2355d5);box-shadow:0 12px 35px -15px rgba(59,130,246,.8)}
+.btn-a:hover{box-shadow:0 15px 38px -10px rgba(59,130,246,.45)}
+.btn-o{border:1px solid rgba(164,193,235,.3);background:rgba(255,255,255,.02)}
+.sec{padding:84px 0;border-top-color:rgba(130,163,218,.095)}
+.eyebrow{color:#7db4ff;letter-spacing:.12em;font-weight:600}
+.eyebrow::before{background:#60a5fa}
+.sec-head h2{max-width:700px}
+h2{font-size:clamp(29px,3.7vw,46px);letter-spacing:-.035em}
+.hero{padding:158px 0 105px;background:radial-gradient(ellipse 46% 68% at 85% 40%,rgba(33,87,172,.13),transparent)}
+.hero::after{background:radial-gradient(circle,rgba(37,99,235,.15),transparent 65%)}
+.hero-grid{grid-template-columns:1.07fr .93fr;gap:55px}
+.hero-identity{font-size:11px;letter-spacing:.15em;color:#8bb5f5}
+h1{font-size:clamp(40px,5.2vw,67px);letter-spacing:-.045em;line-height:1.07}
+h1 em{color:#77aaff;white-space:normal}
+h1 em::after{background:rgba(46,114,218,.13)}
+.hero-sub{max-width:570px;line-height:1.8;color:#bbcade}
+.hero-note{line-height:1.9;color:#91a8c8}
+.avail{background:rgba(52,211,153,.07);border-color:rgba(110,231,183,.24);letter-spacing:.025em}
+.dash{border-color:rgba(106,162,242,.23);box-shadow:0 40px 100px -35px rgba(0,0,0,.75),0 0 70px -48px rgba(59,130,246,.6);transform:perspective(1500px) rotateY(-2deg)}
+.dash-bar{background:#17253d}.tile{background:#111e34;border-color:rgba(140,170,218,.12)}
+.tile-prof{background:linear-gradient(135deg,#13243b,#1d2940)}
+.pf-img{border-color:#60a5fa}.pf-role{color:#7db4ff}
+.dash .bars i{background:linear-gradient(180deg,#60a5fa,rgba(37,99,235,.3))}
+.dash .bars i:nth-child(2n){background:linear-gradient(180deg,#34d399,rgba(16,185,129,.2))}
+.statsband{padding:20px 0 28px}.sband{background:linear-gradient(130deg,#111f35,#14223a);border:1px solid rgba(110,164,242,.18);border-radius:22px;padding:30px}
+.sband b{color:#dbeafe}.sband span{color:#8fa6c7}
+.project-tools{margin-bottom:24px}
+.grid.g3{gap:20px}
+.grid.g3>*{border-color:rgba(130,167,232,.17);border-radius:19px;box-shadow:0 10px 35px -25px rgba(0,0,0,.8);transition:transform .23s,box-shadow .23s,border-color .23s}
+.grid.g3>*:hover{transform:translateY(-5px);border-color:rgba(96,165,250,.5);box-shadow:0 20px 45px -25px rgba(39,111,229,.4)}
+.preview-grid{gap:20px}
+.preview-card{border-radius:18px;overflow:hidden}
+.skills-grid{gap:20px}
+.skill-card{border-color:rgba(130,167,232,.17);background:linear-gradient(140deg,#111e33,#14233a);border-radius:18px}
+.cta-banner{background:linear-gradient(115deg,#132a50,#14223c);border:1px solid rgba(96,165,250,.26);border-radius:24px}
+#services,#about,#products,#pricing,#reviews,#hire{scroll-margin-top:86px}
+#work,#skills,#industries,#process,#faq{scroll-margin-top:86px}
+#hire{background:radial-gradient(ellipse 60% 80% at 50% 80%,rgba(42,94,182,.09),transparent)}
+#cForm{border-radius:20px}
+#pricing .btn-a,#hire .btn-a{color:white}
+#prog{background:linear-gradient(90deg,#2563eb,#60a5fa,#2dd4bf)}
+::selection{background:rgba(59,130,246,.35);color:white}
+:focus-visible{outline-color:#60a5fa}
+.av-recruiter{background:linear-gradient(170deg,#0d1930,#0b1426);position:relative;overflow:hidden}
+.av-recruiter:before{content:'';position:absolute;right:-150px;top:-200px;width:600px;height:600px;border:1px solid rgba(85,155,250,.08);border-radius:50%;pointer-events:none}
+.av-recruiter-layout{position:relative;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:60px}
+.av-recruiter-layout h2{font-size:clamp(32px,4vw,50px);max-width:580px}
+.av-recruiter-layout p{color:var(--muted);max-width:610px;line-height:1.85;margin:18px 0}
+.av-recruiter-pills{display:flex;flex-wrap:wrap;gap:9px;margin:25px 0}
+.av-recruiter-pills span{padding:7px 11px;border-radius:8px;font-size:12px;color:#bbd9fb;border:1px solid rgba(125,180,255,.22);background:rgba(74,129,203,.10)}
+.av-recruiter-actions{display:flex;flex-wrap:wrap;gap:12px}
+.av-recruiter-panel{padding:27px;border-radius:22px;background:linear-gradient(140deg,#162842,#101e33);border:1px solid rgba(112,171,249,.29);box-shadow:0 26px 50px -28px #000}
+.av-eyebrow{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:#93b5e6;font:600 10px var(--mono);letter-spacing:.09em}
+.av-online{color:#6ee7b7;letter-spacing:0}
+.av-person{display:flex;align-items:center;gap:16px;margin:24px 0}
+.av-person img{height:70px;width:70px;border-radius:13px;object-fit:cover;object-position:center top}
+.av-person strong{display:block;font:700 19px var(--disp);margin-bottom:5px}
+.av-person span{display:block;color:#aabbd1;font-size:12px}
+.av-recruiter-panel dl{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:16px}
+.av-recruiter-panel dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0}
+.av-recruiter-panel dt{color:#8aa3c5;font-size:12px}
+.av-recruiter-panel dd{font-size:12px;font-weight:700;text-align:right}
+.av-panel-link{display:flex;justify-content:space-between;color:#94c0ff;font-weight:700;font-size:13px}
+.av-panel-link:hover{color:white}
+@media(max-width:980px){.nav-links{gap:12px}.nav-links a{font-size:11px}.av-recruiter-layout{gap:28px}}
+@media(max-width:780px){.av-recruiter-layout{grid-template-columns:1fr;gap:28px}.hero-grid{gap:32px}.dash{transform:none}.hero{padding-top:130px}.sec{padding:67px 0}}
+@media(max-width:560px){.hero{padding:112px 0 60px}.hero-cta a{flex:1;min-width:160px}.av-recruiter-panel{padding:20px}.av-recruiter-actions a{flex:1;text-align:center}.sband{padding:20px}.sec{padding:56px 0}}
+@media(prefers-reduced-motion:reduce){.grid.g3>*{transition:none}.dash{transform:none}}
+
 </style>
 </head>
 <body>
@@ -602,14 +684,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 <nav id="nav" aria-label="Primary">
   <div class="nav-in">
     <a href="#main" class="logo"><span class="logo-badge">AV</span><span>AnalystVarun<small>DATA &amp; BI STUDIO</small></span></a>
-    <div class="nav-links">
-      <a href="#main">Home</a>
-      <a href="#work">Projects</a><a href="#about">About</a><a href="#skills">Skills</a>
-      <a href="#products">Templates</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-      <a href="#hire" class="btn btn-a btn-sm" style="color:#181206">Hire Me</a>
-    </div>
+    <div class="nav-links"><a href="#main">Home</a><a href="#work">Portfolio</a><a href="#about">About</a><a href="#services">Services</a><a href="#products">Resources</a><a href="#recruiter">For Recruiters</a><a href="#hire" class="btn btn-a btn-sm" style="color:#fff">Let's Talk ↗</a></div>
     <button class="hamb" id="menuBtn" aria-label="Open menu" aria-expanded="false">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
@@ -618,13 +693,13 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 
 <div class="mmenu" id="mmenu">
   <button class="close" id="closeBtn" aria-label="Close menu">[ CLOSE ]</button>
-  <a href="#main" class="ml">Home</a>
-  <a href="#work" class="ml">Projects</a><a href="#about" class="ml">About</a><a href="#skills" class="ml">Skills</a>
-  <a href="#products" class="ml">Templates</a>
-  <a href="#pricing" class="ml">Pricing</a>
-  <a href="#faq" class="ml">FAQ</a>
+  
+  
+  
+  
+  
   <a href="#hire" class="ml btn btn-a">Hire Me</a>
-</div>
+<a href="#main" class="ml">Home</a><a href="#work" class="ml">Portfolio</a><a href="#about" class="ml">About</a><a href="#services" class="ml">Services</a><a href="#products" class="ml">Resources</a><a href="#recruiter" class="ml">Recruiter</a><a href="#hire" class="ml">Contact</a></div>
 
 <main id="main">
 
@@ -632,15 +707,15 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="avail rv"><span class="pulse"></span>AVAILABLE FOR PROJECT INQUIRIES</div>
-      <p class="hero-identity">VARUN KUMAR CHAUBEY / POWER BI DEVELOPER</p><h1 class="rv">Turning complex data into <em>clear business decisions.</em></h1>
+      <div class="avail rv"><span class="pulse"></span>OPEN TO JOB OPPORTUNITIES & FREELANCE PROJECTS</div>
+      <p class="hero-identity">VARUN KUMAR CHAUBEY / POWER BI DEVELOPER</p><h1 class="rv">Turning complex data into <em>business impact.</em></h1>
       <p class="hero-sub rv" style="transition-delay:.16s">I build Power BI dashboards, reliable data models and automated reporting systems. Through <b>AnalystVarun Studio</b>, I help teams turn raw data into actionable insights.</p>
       <p class="ticker rv" id="ticker" style="transition-delay:.22s">building dashboards teams open every morning_</p>
       <div class="hero-cta rv" style="transition-delay:.28s">
         <a href="#work" class="btn btn-a">Explore my projects →</a>
-        <a href="#hire" class="btn btn-o">Discuss a project</a>
+        <a href="#hire" class="btn btn-o">Hire me / Get a quote ↗</a>
       </div>
-      <p class="hero-note rv" style="transition-delay:.34s">POWER BI · SQL · DAX · PYTHON / <b>BUSINESS INTELLIGENCE</b></p>
+      <p class="hero-note rv" style="transition-delay:.34s">POWER BI · SQL · DAX · PYTHON · MICROSOFT FABRIC</p>
     </div>
 
     <!-- Illustrative portfolio snapshot, not live client data -->
@@ -716,6 +791,15 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px soli
       <div><b data-count="100" data-suf="%">100<small>%</small></b><span>ON-TIME DELIVERY</span></div>
     </div>
   </div>
+</section>
+
+
+<!-- REDESIGN V2 · Recruiter-focused fast path; existing portfolio and lead forms remain intact -->
+<section id="recruiter" class="sec av-recruiter" aria-labelledby="av-recruiter-title">
+ <div class="wrap av-recruiter-layout">
+  <div><div class="eyebrow">CAREER / RECRUITER QUICK VIEW</div><h2 id="av-recruiter-title">Hiring a Power BI developer?</h2><p>I'm Varun Kumar Chaubey, a Power BI Developer &amp; BI Engineer with 3+ years of experience translating business requirements into dashboards, data models and reliable reporting workflows.</p><div class="av-recruiter-pills"><span>Power BI &amp; DAX</span><span>SQL &amp; Power Query</span><span>Python ETL</span><span>Microsoft Fabric</span></div><div class="av-recruiter-actions"><a class="btn btn-a" href="mailto:varunchaubey34@gmail.com?subject=Power%20BI%20Developer%20Opportunity">Contact for an interview ↗</a><a class="btn btn-o" href="https://www.linkedin.com/in/varunchaubey/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a></div></div>
+  <div class="av-recruiter-panel"><div class="av-eyebrow">CANDIDATE SNAPSHOT <span class="av-online">● OPEN TO DISCUSSION</span></div><div class="av-person"><img src="images/varun%20photo.webp" alt="Portrait of Varun Kumar Chaubey" loading="lazy" width="64" height="80"><div><strong>Varun Kumar Chaubey</strong><span>Power BI Developer / BI Engineer</span></div></div><dl><div><dt>Experience</dt><dd>3+ years</dd></div><div><dt>Specialization</dt><dd>Power BI · Data engineering</dd></div><div><dt>Focus</dt><dd>Job opportunities &amp; consulting</dd></div></dl><a href="#work" class="av-panel-link">Review actual project work <span aria-hidden="true">↗</span></a></div>
+ </div>
 </section>
 
 <!-- ================= WORK ================= -->
